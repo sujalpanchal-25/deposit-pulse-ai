@@ -37,25 +37,26 @@
 
 ## 📸 Screenshots
 
-> **Note:** Screenshot files have not been captured into `screenshots/` yet because Chrome remote debugging was unavailable during generation. Once you add screenshots to `screenshots/`, uncomment the gallery block below to display them on GitHub.
-
-| View | Expected Filename | What It Shows |
-| :--- | :--- | :--- |
-| **Live Predictor (Ready)** | `screenshots/live-predictor.png` | Dark glassmorphic 3-card form, collapsed sidebar, and `Ready for Prediction` state |
-| **Prediction Verdict & Curve** | `screenshots/prediction-result.png` | SVG propensity gauge (`89.7%`), `Contact Client` badge, and Call Duration What-If curve |
-| **Batch Scoring** | `screenshots/batch-scoring.png` | Batch KPIs, probability histogram, job segment chart, and prioritized outreach table |
-
-<!--
-Uncomment this table after saving the PNG files into the `screenshots/` directory:
-
-| 🎯 Live Predictor & Gauge | 📂 Batch CSV Scoring |
-| :---: | :---: |
-| ![Live Predictor](screenshots/live-predictor.png) | ![Batch Scoring](screenshots/batch-scoring.png) |
+### 🎯 Live Predictor — Ready State
+Dark glassmorphic 3-card form with collapsed sidebar and plain-English field descriptions before clicking **Predict Subscription**.
 
 <p align="center">
-  <img src="screenshots/prediction-result.png" alt="Prediction Verdict and Call Duration Curve" width="85%" />
+  <img src="screenshots/live-predictor.png" alt="Live Predictor Ready State" width="100%" />
 </p>
--->
+
+### 🔮 Prediction Verdict & What-If Curve
+Triggered on button click: displays the circular SVG propensity gauge (`89.7%`), **Contact Client** verdict badge, and interactive **Call Duration What-If Curve**.
+
+<p align="center">
+  <img src="screenshots/prediction-result.png" alt="Prediction Verdict and Call Duration Curve" width="100%" />
+</p>
+
+### 📂 Batch CSV Scoring
+Bulk lead scoring KPIs, probability distribution histogram, top job segments chart, filterable outreach queue, and formula-safe CSV export.
+
+<p align="center">
+  <img src="screenshots/batch-scoring.png" alt="Batch CSV Scoring" width="100%" />
+</p>
 
 ---
 
@@ -65,6 +66,10 @@ Uncomment this table after saving the PNG files into the `screenshots/` director
 14 ML/
 ├── .streamlit/
 │   └── config.toml                # Dark obsidian & electric-cyan theme configuration
+├── screenshots/
+│   ├── live-predictor.png         # Initial Live Predictor view screenshot
+│   ├── prediction-result.png      # Prediction gauge & What-If curve screenshot
+│   └── batch-scoring.png          # Batch CSV scoring view screenshot
 ├── app.py                         # DepositPulse AI Streamlit web application
 ├── model_utility.py               # Simple model/encoder/scaler loading & inference module
 ├── best_xgb_model.pkl             # Trained XGBClassifier champion model
@@ -73,6 +78,7 @@ Uncomment this table after saving the PNG files into the `screenshots/` director
 ├── Bank Marketing Dataset.csv     # Training/evaluation dataset (45,211 records, 17 columns)
 ├── Untitled1.ipynb                # EDA, statistical feature selection & model benchmarking notebook
 ├── requirements.txt               # Python package dependencies
+├── LICENSE                        # MIT License
 └── README.md                      # Repository documentation
 ```
 
@@ -183,3 +189,9 @@ print(f"Prediction: {prediction} | Probability: {probability:.2%}")
 
 - **Frontend:** Streamlit, Custom Glassmorphic CSS, SVG Gauge, Altair
 - **ML & Preprocessing:** XGBoost, scikit-learn, pandas, NumPy, joblib
+
+---
+
+## 📄 License
+
+Distributed under the [MIT License](LICENSE).
