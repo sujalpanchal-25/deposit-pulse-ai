@@ -41,21 +41,21 @@
 Dark glassmorphic 3-card form with collapsed sidebar and plain-English field descriptions before clicking **Predict Subscription**.
 
 <p align="center">
-  <img src="screenshots/live-predictor.png" alt="Live Predictor Ready State" width="100%" />
+  <img src="assets/live-predictor.png" alt="Live Predictor Ready State" width="100%" />
 </p>
 
 ### 🔮 Prediction Verdict & What-If Curve
 Triggered on button click: displays the circular SVG propensity gauge (`89.7%`), **Contact Client** verdict badge, and interactive **Call Duration What-If Curve**.
 
 <p align="center">
-  <img src="screenshots/prediction-result.png" alt="Prediction Verdict and Call Duration Curve" width="100%" />
+  <img src="assets/prediction-result.png" alt="Prediction Verdict and Call Duration Curve" width="100%" />
 </p>
 
 ### 📂 Batch CSV Scoring
 Bulk lead scoring KPIs, probability distribution histogram, top job segments chart, filterable outreach queue, and formula-safe CSV export.
 
 <p align="center">
-  <img src="screenshots/batch-scoring.png" alt="Batch CSV Scoring" width="100%" />
+  <img src="assets/batch-scoring.png" alt="Batch CSV Scoring" width="100%" />
 </p>
 
 ---
@@ -66,7 +66,7 @@ Bulk lead scoring KPIs, probability distribution histogram, top job segments cha
 14 ML/
 ├── .streamlit/
 │   └── config.toml                # Dark obsidian & electric-cyan theme configuration
-├── screenshots/
+├── assets/
 │   ├── live-predictor.png         # Initial Live Predictor view screenshot
 │   ├── prediction-result.png      # Prediction gauge & What-If curve screenshot
 │   └── batch-scoring.png          # Batch CSV scoring view screenshot
