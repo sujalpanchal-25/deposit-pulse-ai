@@ -4,6 +4,7 @@
 
 **A sleek, glassmorphic Streamlit application powered by XGBoost to predict whether a bank client will subscribe to a term deposit.**
 
+[![Live App](https://img.shields.io/badge/Live%20Demo-depositiq.streamlit.app-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://depositiq.streamlit.app/)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.50%2B-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![XGBoost](https://img.shields.io/badge/XGBoost-Classifier-22D3EE?style=for-the-badge&logo=xgboost&logoColor=white)](https://xgboost.readthedocs.io/)
@@ -11,7 +12,9 @@
 [![ROC-AUC](https://img.shields.io/badge/Test%20ROC--AUC-0.845-10B981?style=for-the-badge)](#model-performance)
 [![Recall](https://img.shields.io/badge/Subscriber%20Recall-75%25-6366F1?style=for-the-badge)](#model-performance)
 
-[Features](#-features) • [Screenshots](#-screenshots) • [File Structure](#-file-structure) • [Pipeline](#%EF%B8%8F-ml-pipeline) • [Model Performance](#-model-performance) • [Quickstart](#-quickstart)
+🚀 **Try it live:** [**DepositPulse AI · Term Deposit Predictor**](https://depositiq.streamlit.app/)
+
+[Live Demo](https://depositiq.streamlit.app/) • [Features](#-features) • [Screenshots](#-screenshots) • [File Structure](#-file-structure) • [Pipeline](#%EF%B8%8F-ml-pipeline) • [Model Performance](#-model-performance) • [Quickstart](#-quickstart)
 
 </div>
 
@@ -140,6 +143,8 @@ Evaluated on a stratified **20% holdout test split (`9,043` records)** in `Untit
 ---
 
 ## 🚀 Quickstart
+
+> **🌐 Live Deployment:** Access the hosted app directly at [**DepositPulse AI · Term Deposit Predictor**](https://depositiq.streamlit.app/).
 
 ### 1. Install Dependencies
 
