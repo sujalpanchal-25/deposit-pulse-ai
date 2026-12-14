@@ -78,6 +78,8 @@ Bulk lead scoring KPIs, probability distribution histogram, top job segments cha
 ├── Bank Marketing Dataset.csv     # Training/evaluation dataset (45,211 records, 17 columns)
 ├── Untitled1.ipynb                # EDA, statistical feature selection & model benchmarking notebook
 ├── requirements.txt               # Python package dependencies
+├── packages.txt                   # Linux OpenMP dependency (libgomp1) for XGBoost on Cloud
+├── .gitignore                     # Excludes __pycache__, virtualenvs, and local secrets
 ├── LICENSE                        # MIT License
 └── README.md                      # Repository documentation
 ```
@@ -153,7 +155,14 @@ streamlit run app.py
 
 The app will launch at `http://localhost:8501`.
 
-### 3. Use `model_utility.py` Directly in Python
+### 3. Deploy on Streamlit Community Cloud
+
+1. Push the latest commit (including `.streamlit/config.toml`, `requirements.txt`, `packages.txt`, `app.py`, `model_utility.py`, and `.pkl`/`.csv` files) to GitHub.
+2. Open [share.streamlit.io](https://share.streamlit.io/) and click **Create app**.
+3. Select your repository, branch (`main`), and set **Main file path** to `app.py`.
+4. Under **Advanced settings**, choose **Python `3.12`** or **`3.13`**, then click **Deploy**.
+
+### 4. Use `model_utility.py` Directly in Python
 
 ```python
 import model_utility as mu
